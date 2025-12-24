@@ -1,0 +1,7 @@
+Category,Name,Value
+Profit Analysis,Total Realized Profit (Open Loop),-272.0428655368747
+Profit Analysis,Total Optimal Profit (Perfect),89.60000000000001
+Profit Analysis,Profit Ratio (%),-303.61926957240473
+Forecast Accuracy,Mean Absolute Error (MAE),1.6395494404092503
+Inventory,Total Lost Sales (Units),0.0
+Inventory,Total Holding (Leftover Units),83.53418592237769
